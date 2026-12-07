@@ -2,6 +2,8 @@
 
 **AI Short Film Series · Cinematic Storytelling**
 
+![ABYSS — Night Research Vessel](Images/01_Research_Vessel.jpg)
+
 ## Project Overview | 프로젝트 소개
 
 인류가 아직 도달하지 못한 심해를 배경으로, 미지의 존재와 과거의 탐사 사건을 둘러싼 이야기를 담은 AI 기반 시네마틱 영상 프로젝트입니다.
@@ -48,6 +50,22 @@ An AI-generated cinematic film series exploring the mysteries of the deep ocean 
 - 캐릭터 및 비주얼 일관성 관리
 - 카메라 구도 및 움직임 설계
 - 영상 편집 및 사운드 연출
+
+## Cinematic Stills | 시네마틱 스틸컷
+
+| Submersible Launch | Bioluminescent Ocean |
+| :---: | :---: |
+| ![잠수정 진수](Images/02_Submersible_Launch.jpg) | ![심해 발광 생물](Images/03_Bioluminescent_Ocean.jpg) |
+| 잠수정 진수 — 카메라 구도 및 조명 | 심해 환경 — 세계관 및 분위기 연출 |
+
+## Visual Development | 비주얼 디자인
+
+| Character Design | Diving Suit | ORPHEUS Design |
+| :---: | :---: | :---: |
+| ![주인공 얼굴 시트](Images/04_Character_Design.jpg) | ![잠수복 디자인](Images/05_Diving_Suit.jpg) | ![ORPHEUS 탐사정](Images/06_ORPHEUS_Design.jpg) |
+| 캐릭터 일관성 | 의상 및 장비 디자인 | 탐사정 콘셉트 디자인 |
+
+*Selected AI-generated production images / 공개용으로 선별한 AI 제작 이미지*
 
 ## Copyright
 
