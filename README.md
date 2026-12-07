@@ -47,6 +47,8 @@ I explore creative storytelling through generative AI, video editing, motion gra
 - Suno
 - Canva
 
+[Detailed Creative Skills & Workflow | 상세 제작 역량](Skills/README.md)
+
 ## Creative Process | 제작 과정
 
 Concept → Storytelling → Storyboard → Visual Development → Animation → Editing → Sound Design → Final Output
