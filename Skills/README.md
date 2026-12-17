@@ -29,3 +29,7 @@
 - **RK Logo / MAGIC / BABY** — 로고, 타이포그래피 및 캐릭터 모션 연습
 
 공개용 제작 역량 요약입니다. 상세 프롬프트, 원본 소스 및 개인 자료는 포함하지 않습니다.
+
+## External AI Skills | 외부 AI 스킬
+
+[외부 스킬 라이브러리 / Third-party creative AI skills](External/README.md) — 원저작자 표기 및 라이선스를 포함한 외부 자료와 원본 링크입니다. 개인 제작 역량과 구분됩니다.
